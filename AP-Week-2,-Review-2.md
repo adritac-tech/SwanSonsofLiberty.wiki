@@ -10,6 +10,7 @@ Written Feedback from Sponsor:
 * Good idea to prevent cheating and sharing with the password authentication 
 * Database can have a lock so that people can access it once at school 
 * Teacher should have special accounts for extra privileges 
+* Time lock on when the notes can be accessed
 
 Postmortem Plan Updates:
 * Continues to be used for APUSH tutorials
