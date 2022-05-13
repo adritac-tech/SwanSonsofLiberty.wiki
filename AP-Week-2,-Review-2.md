@@ -7,7 +7,9 @@ Development Plan:
 * Feature 3: Administrator authorization for access
 
 Written Feedback from Sponsor:
-* [to be inserted]
+* Good idea to prevent cheating and sharing with the password authentication 
+* Database can have a lock so that people can access it once at school 
+* Teacher should have special accounts for extra privileges 
 
 Postmortem Plan Updates:
 * Continues to be used for APUSH tutorials
